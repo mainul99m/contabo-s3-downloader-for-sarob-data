@@ -132,3 +132,7 @@ deactivate
 * **Resume Support:** The script checks whether each file already exists locally with the exact same byte size. Already-downloaded files are marked `[SKIP]` and will not be re-downloaded.
 * **Retry Failed Downloads:** If any files fail due to a network interruption, simply re-run the same command. Completed files will be skipped and only missing or incomplete files will be downloaded.
 * **Adjusting Speed:** You can increase or decrease `MAX_WORKERS` in your `.env` file (typically between `5` and `20`) depending on your internet bandwidth.
+
+## Data Guide
+
+See the [data guide](./data-guide.md) for the structure of the exported JSON files and how to access the records and S3 images.
